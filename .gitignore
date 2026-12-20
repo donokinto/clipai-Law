@@ -1,0 +1,23 @@
+# dependencies
+/node_modules
+/.yarn
+
+# next.js / build
+/.next
+/.build
+/out
+/dist
+*.tsbuildinfo
+next-env.d.ts
+
+# env & secrets
+.env
+.env*.local
+.abacus.donotdelete
+
+# logs
+*.log
+/.logs
+
+# os
+.DS_Store
